@@ -1,0 +1,29 @@
+body {
+    text-align: center;
+   
+}
+
+.country-dataa  {
+    gap: 2em;
+    display: grid;
+    grid-template-columns: repeat(5,25em);
+    grid-template-rows: repeat(5,auto);
+    justify-content: space-around;
+    margin-top: 2em;
+    background-color: rgb(215, 213, 213);
+    /* height: auto; */
+    width: 100%;
+    font-size: 1.0em;
+    padding: 1.5em;
+
+}
+
+.flag-box{
+    padding: 1.5em;
+    font-size: 1.5em;
+}
+
+
+#populationchart{
+    background-color: rgb(175, 67, 67);
+}
